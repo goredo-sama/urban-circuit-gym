@@ -41,3 +41,20 @@ Fotos de Unsplash bajo la Licencia Unsplash (uso comercial permitido, sin atribu
 | uc-35-mano-mancuerna.jpg | yousef samuil | https://unsplash.com/photos/MJcI-gtxr4U |
 | uc-36-manos-magnesia.jpg | Birk Enwald | https://unsplash.com/photos/cdiAOvbwEgE |
 | uc-37-discos-rack.jpg | Andrew Valdivia | https://unsplash.com/photos/bP82pq5z_PE |
+
+## Campaña 2x1 enero (fotos de Unsplash)
+- 2x1-01-choque-puno — Beta Boulders (R0gWK7ZB19E)
+- 2x1-02-saludo-manos — Chris Liverani (9cd8qOgeNIY)
+- 2x1-03-saludo-gym — Roberto Shumski (sllgZyYsmJc)
+- 2x1-04-manos-juntas — Leo_Visions (vXylQDjhq1Q)
+- 2x1-05-dos-kettlebells-pies — Mads Eneqvist (c-iX42QHg3w)
+- 2x1-06-kettlebells-pista — Alora Griffiths (vfXc3kgW9q4)
+- 2x1-07-mancuernas-pista — Alora Griffiths (zEAX0E0KJxs)
+- 2x1-08-dos-mancuernas — VD Photography (v9QOeuh6qog)
+- 2x1-09-tenis-mancuernas — VD Photography (2yGAiiKkvH8)
+- 2x1-10-corredores-sendero — Urban Vintage (8TJbrQGKFyU)
+- 2x1-11-corredores-atardecer — Huckster (V62UrdknDCA)
+- 2x1-12-corredores-bn — Tom Patmore (y1VV7kG9LU4)
+- 2x1-13-par-kettlebells — Kedibone Isaac Makhumisane (3tWETw5GRsE)
+- 2x1-14-dos-pares-tenis — Mnz (KDmItsN13cw)
+- 2x1-15-tenis-par — Devin Avery (_vyHZqcq04w)
