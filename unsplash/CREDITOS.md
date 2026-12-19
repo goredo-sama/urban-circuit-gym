@@ -68,3 +68,4 @@ Fotos de Unsplash bajo la Licencia Unsplash (uso comercial permitido, sin atribu
 - 2x1-23-kettlebells-fila — Heidi Erickson (CPSjcuuV8E8)
 - 2x1-24-guantes-negros — Bogdan Yukhymchuk (XmvuWRDimrg)
 - 2x1-25-guantes-alto — Moustafa Neamatalla (G-ChBzcwNJA)
+- 2x1-27-plancha-pareja — Mina Rad (bJvDVW26_5Q)
